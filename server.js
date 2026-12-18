@@ -6,7 +6,7 @@ const axios = require('axios');
 const app = express();
 
 app.use(cors({
-  origin: 'https://www.prorideschool.com/' 
+  origin: 'https://www.prorideschool.com' 
 }));
 app.use(express.json());
 
